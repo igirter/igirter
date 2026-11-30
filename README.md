@@ -1,19 +1,35 @@
 # Игорь Терещенко
 
-**Junior Python Backend Developer · Челябинск**
+**Junior Python Backend Developer** · Челябинск · Офис, гибрид или удалённо
 
-Разрабатываю API на Python. В дипломном проекте собрал интернет-магазин роутеров и связал оформление заказа с уведомлением в Telegram. Ищу первую позицию Python backend-разработчика.
+Разрабатываю REST API на FastAPI, моделирую данные в SQLAlchemy и связываю сервисы через RabbitMQ. В дипломном Router Shop заказ проходит от формы на React до записи в SQLite и уведомления в Telegram. Ищу первую позицию в Python backend-разработке.
 
-## Проекты
+## Избранные проекты
 
-### [Router Shop — интернет-магазин роутеров](https://github.com/igirter/Router_shop/tree/feature/full-shop)
+### [Router Shop · Интернет-магазин роутеров](https://github.com/igirter/Router_shop)
 
-Покупатель выбирает товар в интерфейсе на React и оформляет заказ через API на FastAPI. Backend передаёт событие в RabbitMQ, а отдельный сервис отправляет уведомление в Telegram. Backend, frontend, брокер и сервис уведомлений запускаются через Docker Compose.
+Дипломный проект. API обслуживает каталог и заказы, валидирует запросы через Pydantic и сохраняет позиции заказа в SQLite. Сервис на aiogram обрабатывает события из RabbitMQ. В README есть схема архитектуры, маршруты API и инструкция запуска через Docker Compose.
 
-[Точка входа API](https://github.com/igirter/Router_shop/blob/feature/full-shop/backend/main.py) · [Конфигурация четырёх сервисов](https://github.com/igirter/Router_shop/blob/feature/full-shop/docker-compose.yml)
+[Маршруты FastAPI](https://github.com/igirter/Router_shop/blob/main/backend/src/routers.py) · [Модели SQLAlchemy](https://github.com/igirter/Router_shop/blob/main/backend/src/models.py) · [Обработка заказа](https://github.com/igirter/Router_shop/blob/main/backend/src/service.py)
 
 ### [Сайт массажиста](https://github.com/igirter/massage_website)
 
-Сайт на React и Vite. Посетитель может посмотреть услуги, цены, опыт специалиста и контакты. Каждый раздел вынесен в отдельный компонент.
+Адаптивный сайт на React и Vite. Разделы услуг, цен и опыта вынесены в отдельные компоненты. Проверки Playwright покрывают четыре ширины экрана от 375 до 1440 пикселей.
 
-[Структура страницы в App.jsx](https://github.com/igirter/massage_website/blob/main/src/App.jsx)
+[Компоненты страницы](https://github.com/igirter/massage_website/blob/main/src/App.jsx) · [Отчёт Playwright](https://github.com/igirter/massage_website/blob/main/site-check-results/report.json)
+
+## Рабочий стек
+
+| Область | Технологии |
+| --- | --- |
+| Backend | Python, FastAPI, REST API, Pydantic, asyncio |
+| Данные | SQL, SQLAlchemy, SQLite |
+| Инструменты | Git, Docker, RabbitMQ, pytest |
+| Frontend | JavaScript, React, HTML, CSS |
+
+## Образование и практика
+
+- **Школа 21 (Сбер)** · учусь. Работал над командным MCP-проектом на Python с SQLite и pytest. В заданиях по аналитике писал SQL-запросы для расчёта активности и удержания пользователей.
+- **Компьютерная академия ТОП** · веб-разработка на Python, 2025–2026.
+
+По проектам можно связаться со мной через [GitHub Issues](https://github.com/igirter/igirter/issues).
